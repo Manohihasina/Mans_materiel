@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "seance-02/journal-seance-02.md",
+                "file": "seance-03/journal-seance-03.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "journal-seance-02"
+              "title": "journal-seance-03"
             }
           }
         ]
@@ -190,8 +190,13 @@
   },
   "active": "18893c7ee8ea69ff",
   "lastOpenFiles": [
-    "seance-01/journal-seance-01.md",
+    "seance-03/captures/Screenshot 2026-12-23 184800.png",
+    "seance-03/captures/Screenshot 2026-12-23 184517.png",
+    "seance-03.zip",
     "seance-02/journal-seance-02.md",
+    "seance-03/journal-seance-03.md",
+    "seance-03/captures",
+    "seance-01/journal-seance-01.md",
     "seance-02/captures/Screenshot 2026-12-22 181921.png",
     "seance-02/captures/Screenshot 2026-12-22 182224.png",
     "seance-01/preparation.md",
